@@ -10,7 +10,6 @@ A Spring Boot REST API for managing students and their enrolled courses, built w
 - **Roll Number:** 12412006
 - **Program:** B.Tech in Information Technology (5th Semester, 2026–2027)
 - **Institution:** Indian Institute of Information Technology (IIIT), Sonepat
-- **GitHub:** [https://github.com/Samarthraje22](https://github.com/Samarthraje22)
 
 ---
 
